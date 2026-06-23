@@ -1,4 +1,5 @@
 module app.service {
-    requires app.data;
+    requires transitive app.data;
+
     exports app.service;
 }
